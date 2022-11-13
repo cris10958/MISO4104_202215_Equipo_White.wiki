@@ -27,7 +27,7 @@ Una vez creado el ejercicio de pruebas, es muy util para incorporarlo en las tar
 ## Kraken:
 > **PROS**
 * La forma de expresar las pruebas en lenguaje natural permite un mejor entendimiento de lo que se debe probar, incluso para que otra persona realice el mantenimiento del script de prueba.
-* El informe final que se genera despues de la ejecución es muy completa para presentar como resultado de todo el ciclo de pruebas.
+* El informe final que se genera despues de la ejecución es muy completa para presentar como documentación de todo el ciclo de pruebas.
 * La curva de aprendizaje es relativamente corta ya que tiene una navegación intuitiva.
 * Permite la reutilización de codigo de manera muy eficiente. 
 
@@ -39,7 +39,4 @@ Una vez creado el ejercicio de pruebas, es muy util para incorporarlo en las tar
 * Solo permite la validación de flujos mas no de contenido de los elementos lo que dificulta la comparación de componentes en algunas situaciones de pruebas.
 
 > **Conclusión Kraken**
-
-
-## Conclusiones Finales:
-Como equipo y basandonos en los 2 escenarios que se vienen trabajando en el curso, 
+Dado que es una herramienta bastante completa y de facil aprendizaje puede ser util incorporarla en equipos de trabajo con personal reducido o que no tengan tanta experiencia en el tema de pruebas, esto dado que la herramienta es muy intuitiva y el periodo de adaptación es rapido, lo cual ayuda tambien en aquellos casos cuando el tiempo para hacer testing esta comprometido.
