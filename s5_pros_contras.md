@@ -47,8 +47,8 @@ Dado que es una herramienta bastante completa y de facil aprendizaje puede ser u
 
 Finalmente, despues de haber trabajado las 2 herramientas, se han contemplado cambios las 2 estrategias de pruebas que se han evolucionado desde el inicio del curso, estos cambios se han actualizado en cada uno de los siguientes documentos:
 
-[Estrategia de Pruebas - Presupuesto 1](https://uniandes-my.sharepoint.com/:w:/g/personal/a_benitezm_uniandes_edu_co/Eembh--PCfJPtmTI8D_xuVcB6jQ9WI1lofenSLLTnowWQA?e=vC0bYD)
+[Estrategia de Pruebas - Presupuesto 1](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/ERpWSoKTHNtJp7SF3G0-imABrU0OoKjelQDu_6-7You8hA?e=doHbbj)
 
-[Estrategia de Pruebas - Presupuesto 2](https://uniandes-my.sharepoint.com/:w:/g/personal/a_benitezm_uniandes_edu_co/ET6hU7LlpzxGg73Ehxys7XoBwlz3r1xw4K3Qmuc5fuFzuA?e=izhU48)
+[Estrategia de Pruebas - Presupuesto 2](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EWa8nPR3UhBGhNw379b-w8ABfvUTSItvqigLrOLRRid30w?e=i16Ndp)
 
 
