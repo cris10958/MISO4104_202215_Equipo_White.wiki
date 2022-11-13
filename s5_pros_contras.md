@@ -28,12 +28,15 @@ Una vez creado el ejercicio de pruebas, es muy util para incorporarlo en las tar
 > **PROS**
 * La forma de expresar las pruebas en lenguaje natural permite un mejor entendimiento de lo que se debe probar, incluso para que otra persona realice el mantenimiento del script de prueba.
 * El informe final que se genera despues de la ejecución es muy completa para presentar como resultado de todo el ciclo de pruebas.
+* La curva de aprendizaje es relativamente corta ya que tiene una navegación intuitiva.
+* Permite la reutilización de codigo de manera muy eficiente. 
 
 > **CONTRAS**
 * La configuración inicial no es sencilla, se requiren realizar varios ajustes e instalar librerias externas para que funcione.
 * Para realizar el testing de un proyecto Web se requiere instalar los SDK de Android Studio que son netamente para aplicaciones moviles.
 * La funcionalidad en el sistema operativo Windows no es totalmente funcional. por ejemplo, solo permite tener un archivo con extensión .feature en la carpeta del proyecto.
-* Existe muy poca documentación del producto, se debe complementar con documentación de Selenium para entender mejor 
+* Existe muy poca documentación del producto, se debe complementar con documentación de Selenium para entender mejor.
+* Solo permite la validación de flujos mas no de contenido de los elementos lo que dificulta la comparación de componentes en algunas situaciones de pruebas.
 
 > **Conclusión Kraken**
 
