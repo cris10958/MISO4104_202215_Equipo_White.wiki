@@ -43,7 +43,7 @@ Una vez creado el ejercicio de pruebas, es muy util para incorporarlo en las tar
 Dado que es una herramienta bastante completa y de facil aprendizaje puede ser util incorporarla en equipos de trabajo con personal reducido o que no tengan tanta experiencia en el tema de pruebas, esto dado que la herramienta es muy intuitiva y el periodo de adaptación es rapido, lo cual ayuda tambien en aquellos casos cuando el tiempo para hacer testing esta comprometido.
 
 
-> **Conclusiones Finales **
+> **Conclusiones Finales**
 
 Finalmente, despues de haber trabajado las 2 herramientas, se han contemplado cambios las 2 estrategias de pruebas que se han evolucionado desde el inicio del curso, estos cambios se han actualizado en cada uno de los siguientes documentos:
 
