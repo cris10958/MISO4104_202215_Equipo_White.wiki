@@ -29,3 +29,7 @@ Claramente solo una persona haciendo pruebas, por lo menos con la herramienta Cy
 * La configuración inicial no es sencilla, se requiren realizar varios ajustes e instalar librerias externas para que funcione.
 
 > **Conclusión Kraken**
+
+
+## Conclusiones Finales:
+Como equipo y basandonos en los 2 escenarios que se vienen trabajando en el curso, 
