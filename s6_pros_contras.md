@@ -24,3 +24,7 @@ Se realizo la evaluación de las 2 herramientas de regresión visual, aunque amb
 * Nos da la impresión que es una herramienta bastante inestable, ya que el analisis vario de una ejecucion a otro sin haber modificado las imagenes.
 * Toda la configuración principal se realiza en el archivo .json lo que lo vuelve estatico, construimos un build.js que nos ayudo a regenerar el archivo cada vez que teniamos nuevos imagenes.
 * La lectura de imagenes la realiza de una URL. Cuando estoy evaluando el sitio directo super bueno, pero si trato de hacer regresión visual de imagenes previamente capturadas en el ciclo de pruebas, debemos subir esas evidencias a un repositorio y actualizar las URL.
+
+
+Para más claridad del tema, hicimos el siguiente video explicando lo realizado esta semana y el uso de estas herramientas de regresion visual
+[Video semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/a_benitezm_uniandes_edu_co/EZDTeVNnSd1Ki8oH2k3OCyoBX2P-8U_Da74FIsALz9S3jw?e=d4fSlW)
