@@ -6,6 +6,11 @@ Welcome to the MISO4104_202215_Equipo_White wiki!
 * Alexander Contreras
 * Alexander Benitez
 
+## Semana 7
+
+### [Generación de Datos](s7_datos)
+
+
 ## Semana 6
 
 ### [Pros y Contras - Herramientas Utilizadas para Regresión Visual](s6_pros_contras)
