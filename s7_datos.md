@@ -70,8 +70,8 @@ Con esta tecnica se construyeron los escenarios:
 |116 | Page | Un-publish Page published with Datapool Pseudo | Crear Page -> Titulo y descrpcion del datapool pseudo aleatorio -> creacion exitosa. -> view Page ->  unpublish options.|
 |117 | Page | Edit Page with Tittle  greater than 255 character with Datapool Pseudo | Crear Page -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit Page  -> edit Titulo with more 255 character -> error|
 
-
-
+### Pool de datos aleatorio
+Para la generacion de datos aleatorios, se utilizaron 2 tecnicas, la utilidad de kraken para estos datos faker y las provistas propiamente por faker.js
 
 
 
