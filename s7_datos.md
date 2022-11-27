@@ -73,7 +73,10 @@ Con esta tecnica se construyeron los escenarios:
 ### Pool de datos aleatorio
 Para la generacion de datos aleatorios, se utilizaron 2 tecnicas, la utilidad de kraken para estos datos faker y las provistas propiamente por faker.js
 
+Con esta tecnica se construyeron los escenarios:
 
+|ID|Sección|Nombre Prueba|Pasos de la Prueba|
+|---|-------|-------------|------------------|
 
 
 
