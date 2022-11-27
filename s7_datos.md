@@ -18,6 +18,73 @@ Esto nos permite la construccion dinamica de los scripts teniendo en cuenta que 
 
 ![image](https://user-images.githubusercontent.com/111475768/204162505-65d8721a-cccd-4dec-80f9-5e97ca191213.png)
 
+Con esta tecnica se construyeron los escenarios:
+
+
+|ID|Sección|Nombre Prueba|Pasos de la Prueba|
+|---|-------|-------------|------------------|
+|91 | Post | Create Post with Datapool Apriori | Crear Post -> Titulo y descrpcion del datapool inicial -> creacion exitosa.|
+|92 | Post | Edit Post Tittle with Datapool Apriori | Crear Post -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit post -> edit Titulo |
+|93 | Post | Un-publish Post published with Datapool Apriori | Crear Post -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> view post ->  unpublish options. |
+|94 | Post | Edit Post with Tittle  greater than 255 character | Crear Post -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit post -> edit Titulo with more 255 character -> error |
+|95 | Post | Create Post with empty fields | Crear Post -> Titulo y descrpcion vacios -> creacion fallida. -> BUG (Si lo dejo guardar) |
+96 | Post | Create Post with Datapool Pseudo | Crear Post -> Titulo y descrpcion del datapool pseudo aleatorio-> creacion exitosa.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
