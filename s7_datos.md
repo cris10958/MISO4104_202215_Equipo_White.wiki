@@ -28,7 +28,6 @@ Con esta tecnica se construyeron los escenarios:
 |93 | Post | Un-publish Post published with Datapool Apriori | Crear Post -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> view post ->  unpublish options. |
 |94 | Post | Edit Post with Tittle  greater than 255 character | Crear Post -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit post -> edit Titulo with more 255 character -> error |
 |95 | Post | Create Post with empty fields | Crear Post -> Titulo y descrpcion vacios -> creacion fallida. -> BUG (Si lo dejo guardar) |
-|96 | Post | Create Post with Datapool Pseudo | Crear Post -> Titulo y descrpcion del datapool pseudo aleatorio-> creacion exitosa. |
 |103 | Page | Create Page with Datapool Apriori | Crear Page -> Titulo y descrpcion del datapool inicial -> creacion exitosa.|
 |104 | Page | Edit Page Tittle with Datapool Apriori | Crear Page -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit Page -> edit Titulo |
 |105 | Page | Un-publish Page published with Datapool Apriori | Crear Page -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> view Page ->  unpublish options. |
