@@ -14,6 +14,11 @@ Esto basicamente lo que hara es crear dinamicamente los scripts de ejecución de
 
 ![image](https://user-images.githubusercontent.com/111475768/204162277-37eb2a2e-2777-4e3b-a044-3f4906acfa50.png)
 
+Esto nos permite la construccion dinamica de los scripts teniendo en cuenta que desde el script de kraken no podria llamar de forma directa al arreglo de datos
+![image](https://user-images.githubusercontent.com/111475768/204162505-65d8721a-cccd-4dec-80f9-5e97ca191213.png)
+
+
+
 
 
 
