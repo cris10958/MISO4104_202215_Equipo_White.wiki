@@ -72,6 +72,12 @@ Con esta tecnica se construyeron los escenarios:
 ### Pool de datos aleatorio
 Para la generacion de datos aleatorios, se utilizaron 2 tecnicas, la utilidad de kraken para estos datos faker y las provistas propiamente por faker.js
 
+La generación de datos para las pruebas puede depender mucho del proceso y de la herramienta que se esté utilizando, algunos escenarios pueden regresar errores pero no siempre en la misma ubicación, ya sea porque se evalúe un campo en especifico o un flujo como un todo, esto hace que por lo menos en kraken realizar pruebas con escenarios outline sea un poco restrictivo, cada escenario puede necesitar datos en distinta forma, por ejemplo un string aleatorio, un string aleatorio de cierta longitud, un campo previamente creado, etc...
+
+No fue posible integrar este tipo de datos en los Examples de las pruebas en kraken por lo que fue necesario crear por cada escenario una prueba única, caso contrario el desarrollo hubiese sido mas rápido con pruebas más extensas.
+
+En el caso de pruebas que involucran flujos concretos se usaron datos a priori con algúnos aleatorios, los datos a priori daban inicio a un flujo (como hacer un logín con un usuario previamente registrado) y los datos aleatorios permitian realizar la prueba esperada.
+
 Con esta tecnica se construyeron los escenarios:
 
 |ID|Sección|Nombre Prueba|Pasos de la Prueba|
