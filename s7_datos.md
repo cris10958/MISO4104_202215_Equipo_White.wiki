@@ -27,12 +27,12 @@ Con esta tecnica se construyeron los escenarios:
 |92 | Post | Edit Post Tittle with Datapool Apriori | Crear Post -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit post -> edit Titulo |
 |93 | Post | Un-publish Post published with Datapool Apriori | Crear Post -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> view post ->  unpublish options. |
 |94 | Post | Edit Post with Tittle  greater than 255 character | Crear Post -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit post -> edit Titulo with more 255 character -> error |
-|95 | Post | Create Post with empty fields | Crear Post -> Titulo y descrpcion vacios -> creacion fallida. -> BUG (Si lo dejo guardar) |
+|95 | Post | Create Post with empty fields | Crear Post -> Titulo y descrpcion vacios -> creacion fallida. -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/35 |
 |103 | Page | Create Page with Datapool Apriori | Crear Page -> Titulo y descrpcion del datapool inicial -> creacion exitosa.|
 |104 | Page | Edit Page Tittle with Datapool Apriori | Crear Page -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit Page -> edit Titulo |
 |105 | Page | Un-publish Page published with Datapool Apriori | Crear Page -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> view Page ->  unpublish options. |
 |106 | Page | Edit Page with Tittle  greater than 255 character with Datapool Apriori | Crear Page -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit Page -> edit Titulo with more 255 character -> error |
-|107 | Page | Create Page with empty fields | Crear Page -> Titulo y descrpcion vacios -> creacion fallida. -> BUG (Si lo dejo guardar) |
+|107 | Page | Create Page with empty fields | Crear Page -> Titulo y descrpcion vacios -> creacion fallida. -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/36 |
 
 Adicional a ello se construyeron algunos escenarios con valores predefinidos directamente en los pasos de la prueba, estos son los listados a continuación:
 
@@ -182,7 +182,7 @@ Con esta tecnica se construyeron los escenarios:
 
 
 
-
+### Para el ver el detalle de los 120 escenarios ejecutados de manera consolidada, puede hacerlo Aqui
 
 
 
