@@ -76,9 +76,45 @@ Con esta tecnica se construyeron los escenarios:
 
 |ID|Sección|Nombre Prueba|Pasos de la Prueba|
 |---|-------|-------------|------------------|
-
-
-
+|25	|Login|	intento login fallido|dar click a botón login sin usuario y sin contraseña -> error: Please fill out the form to sign in. |
+|26 |Login|	intento login fallido|		llenar campo con email no registrado y sin contraseña -> error: Please fill out the form to sign in. |
+|27 |Login|	intento login fallido|		llenar campo con contraseña invalida y sin correo ->error: Please fill out the form to sign in.|
+|28 |Login|	intento login fallido|		llenar campo con email registrado y sin contraseña -> error: Please fill out the form to sign in.|
+|29 |Login|	intento login fallido|		llenar campo con contraseña valida y sin correo -> error: Please fill out the form to sign in.|
+|30 |Login|	intento login fallido|		llenar campo con email en formato inválido y contraseña invalida -> error: Please fill out the form to sign in. |
+|31 |Login|	intento login fallido|		llenar campo con email en formado inválido y contraseña valida -> error: Please fill out the form to sign in. |
+|32 |Login|	intento login fallido|		llenar campo con email con longitud mayor a 255 caractéres y contraseña valida -> error: Please fill out the form to sign in. |
+|33 |Login|	intento login fallido|		llenar campo con email valido y contraseña con longitud mayor a 255 caractéres -> error: Your password is incorrect.|
+|34 |Login|	intento login fallido|		llenar campo con email que supere validación de email lo mas corto posible y contraseña valida -> error: There is no user with that email address. |
+|35 |Login|	Login exitoso		llenar| campo con email y contraseña validos -> login exitoso|
+|36	|Profile update|actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con string de mas de 255 caracteres -> guardar cambios (no da error) -> visitar sitio web -> la página del autor carga con normalidad pero muestra un mensaje 404|
+|37	|Profile update| actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con string con caracteres especiales -> guardar cambios (no da error, los caracteres especiales son eliminados)
+ -> visitar sitio web -> la página del autor carga con normalidad pero muestra un mensaje 404|
+|38	|Profile update| actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con solo un punto (.) -> guardar cambios (no da error) -> visitar sitio web -> la página carga pero muestra
+un mensjae 404 not found|
+|39	|Profile update	|actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con solo un backslash (/) -> guardar cambios (no da error el sistema elimina el caracter y coloca la palabra user)
+-> visitar sitio web -> la página carga con normalidad pero muestra un mensaje 404|
+|40	|Profile update| actualizar slug luego visitar sitio	|Login -> settings -> your profile -> slug vacio -> guardar cambios (no da error el sistema reemplaza el slug vacio con la palabra user)
+-> visitar sitio web -> la página carga con normalidad pero muestra un mensaje 404|
+|41|Profile update|	actualizar nombre	|	Login -> settings -> your profile -> nombre vacio -> save -> error: Please enter a name.|
+|42	|Profile update|	actualizar nombre	|	Login -> settings -> your profile -> nombre aleatorio con longitud mayor a 192 caracteres -> bug: el texto desplaza al botón guardar y no es posible hacer
+el update.|
+|43 |	Profile update |	actualizar nombre |		Login -> settings -> your profile -> nombre aleatorio con longitud menor a 191 caracteres  -> save -> guardado exitoso|
+|44 |	Profile update |	actualizar email |		Login -> settings -> your profile -> email vacio -> save -> error: Please supply a valid email address|
+|45 |	Profile update |	actualizar email |		Login -> settings -> your profile -> email que pase validacion pero muy corto (6 caracteres ) -> save -> guardado exitoso|
+|46 |	Profile update |	actualizar email |		Login -> settings -> your profile -> email con caracteres especiales en el dominio -> save -> error: Please supply a valid email address|
+|47 |	Profile update |	actualizar email |		Login -> settings -> your profile -> email con caracteres especiales en el nombre -> save -> error: Please supply a valid email address|
+|48 |	Profile update |	actualizar contrasena |	sin datos	no llenar campos y dar click al boton change password -> error:  en campo old password  Your current password is required to set a new one |
+|49 |	Profile update |	actualizar contrasena |		llenar solo campo new password -> click al boton change password -> error: Your current password is required to set a new one |
+|50 |	Profile update |	actualizar contrasena |		llenar solo el campo new password pero con números repetidos de longitud 11 -> click al boton change password -> error:  Sorry, you cannot use an insecure password. |
+|51 |	Profile update |	actualizar contrasena |		llenar ambos campos pero con contrasenas diferentes -> click al botón change password -> error:  Your new passwords do not match |
+|52 |	Profile update |	actualizar contrasena |		llenar solo el campo verify password -> click al boton change password -> error:  Your new passwords do not match |
+|53 |	Profile update |	actualizar contrasena |		llenar ambos campos con contraseñas iguales pero de longitud menor a 10 -> click al boton change password -> error:  Password must be at least 10 characters long. |
+|54 |	Profile update |	actualizar contrasena |		llenar ambos campos con contraseñas iguales pero de longitud igual a 10 -> click al boton change password -> error:  Your current password is required to set a new one |
+|55 |	Profile update |	actualizar contrasena |		llenar solo el campo Old password con contrasena falsa -> click al boton change password -> error:  Sorry, passwords can't be blank |
+|56 |	Profile update |	actualizar contrasena |		llenar campo Old password con la contraseña real y los demas campos vacios -> click al boton change password -> error: Sorry, passwords can't be blank|
+|57 |	Profile update |	actualizar contrasena |		llenar campo Old password con la contraseña real y los demas campos con numeros repetidos -> click al boton change password -> error:  Sorry, you cannot use an insecure password. |
+|58 |	Profile update |	actualizar contrasena |		llenar campo Old password con la contraseña real y los demas campos con contrasena alfanumerica -> click al boton change password -> success:   Password updated  |
 
 
 
