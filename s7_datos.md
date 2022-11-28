@@ -39,7 +39,7 @@ Adicional a ello se construyeron algunos escenarios con valores predefinidos dir
 |ID|Sección|Nombre Prueba|Pasos de la Prueba|
 |---|-------|-------------|------------------|
 |62|tag create|Campo name solamente|campo name vacio-> clic new tag (Error de campo: You must specify a name for the tag)|
-|72|tag edit|Campo name solamente|Crear tag->Editar tag->campo name vacio-> clic new tag (Error de campo: You must specify a name for the tag)|
+|72|tag edit|Campo name solamente|Crear tag->Editar tag->campo name ingresando solamente un espacio " "-> clic new tag (Error de campo: You must specify a name for the tag)|
 
 ### Pool de datos (pseudo) aleatorio dinámico
 Para la generacion de datos pseudo aleatorios, se utilizó principalmente la herramienta Mockaroo y su respectiva libreria para usar en node.js
