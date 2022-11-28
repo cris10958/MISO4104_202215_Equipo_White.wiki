@@ -82,6 +82,30 @@ Con esta tecnica se construyeron los escenarios:
 
 |ID|Sección|Nombre Prueba|Pasos de la Prueba|
 |---|-------|-------------|------------------|
+| 1   | Members | Crear member exitoso  | Login -> Opción members -> Crear member sin nombre, sin notas y con correo -> Verificar member creado                            |
+| 2   | Members | Crear member exitoso  | Login -> Opción members -> Crear member con nombre, con correo y sin notas -> Verificar member creado                            |
+| 3   | Members | Crear member exitoso  | Login -> Opción members -> Crear member con nombre, con correo y notas de menos de 500 caracteres -> Verificar member creado     |
+| 4   | Members | Crear member fallido  | Login -> Opción members -> Crear member con nombre, con correo y notas de mas de 500 caracteres -> Verificar error longitud      |
+| 5   | Members | Crear member fallido  | Login -> Opción members -> Crear member con un correo invalido -> Verificar error correo                                         |
+| 6   | Members | Crear member fallido  | Login -> Opción members -> Crear member con correo de un member existente -> Verificar error member existente                    |
+| 7   | Members | Crear member fallido  | Login -> Opción members -> Crear member con correo y label de 10 caracteres -> Verificar member creado                           |
+| 8   | Members | Crear member fallido  | Login -> Opción members -> Crear member con correo y label mayor a 1000 caracteres -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/30 |
+| 9   | Members | Editar member exitoso | Login -> Opción members -> Buscar member creado -> Editar nombre -> Verificar member editado                                     |
+| 10  | Members | Editar member exitoso | Login -> Opción members -> Buscar member creado -> Editar correo -> Verificar member editado                                     |
+| 11  | Members | Editar member exitoso | Login -> Opción members -> Buscar member creado -> Editar nota -> Verificar member editado                                       |
+| 12  | Members | Editar member fallido | Login -> Opción members -> Buscar member creado -> Editar con correo invalido -> Verificar error correo                          |
+| 13  | Members | Editar member fallido | Login -> Opción members -> Buscar member creado -> Editar correo vacio -> Verificar error correo                                 |
+| 14  | Members | Editar member fallido | Login -> Opción members -> Buscar member creado -> Editar con correo existente -> Verificar error correo                         |
+| 15  | Members | Editar member fallido | Login -> Opción members -> Buscar member creado -> Editar con nota mayor a 500 caracteres invalido -> Verificar error correo     |
+| 16  | Members | Editar member fallido | Login -> Opción members -> Buscar member creado -> Editar label mayor a 1000 caracteres -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/31 |
+| 17  | Members | Buscar filtro exitoso | Login -> Opción members -> Buscar member no existente -> verificar lista en ceros                                                |
+| 18  | Members | Buscar filtro exitoso | Login -> Opción members -> Buscar member existente -> verificar lista con un member                                              |
+| 19  | Members | Buscar filtro fallido | Login -> Opción members -> Buscar member filtro "name is" con texto superior a 16000 caracteres -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/29 |
+| 20  | Members | Buscar filtro fallido | Login -> Opción members -> Buscar member filtro "name contains" con texto superior a 16000 caracteres -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/29 |
+| 21  | Members | Buscar filtro fallido | Login -> Opción members -> Buscar member filtro "does not contain" con texto superior a 16000 caracteres -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/29 |
+| 22  | Members | Buscar filtro fallido | Login -> Opción members -> Buscar member filtro "starts with" con texto superior a 16000 caracteres -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/29 |
+| 23  | Members | Buscar filtro fallido | Login -> Opción members -> Buscar member filtro "ends with" con texto superior a 16000 caracteres -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/29 |
+| 24  | Members | Buscar filtro fallido | Login -> Opción members -> Buscar member filtro "starts with" y "ends with" con texto cada uno superior a 8000 caracteres -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/29 |
 |25	|Login|	intento login fallido|dar click a botón login sin usuario y sin contraseña -> error: Please fill out the form to sign in. |
 |26 |Login|	intento login fallido|		llenar campo con email no registrado y sin contraseña -> error: Please fill out the form to sign in. |
 |27 |Login|	intento login fallido|		llenar campo con contraseña invalida y sin correo ->error: Please fill out the form to sign in.|
@@ -116,6 +140,12 @@ Con esta tecnica se construyeron los escenarios:
 |56 |	Profile update |	actualizar contrasena |		llenar campo Old password con la contraseña real y los demas campos vacios -> click al boton change password -> error: Sorry, passwords can't be blank|
 |57 |	Profile update |	actualizar contrasena |		llenar campo Old password con la contraseña real y los demas campos con numeros repetidos -> click al boton change password -> error:  Sorry, you cannot use an insecure password. |
 |58 |	Profile update |	actualizar contrasena |		llenar campo Old password con la contraseña real y los demas campos con contrasena alfanumerica -> click al boton change password -> success:   Password updated  |
+| 108 | Settings newsletters | Agregar newsletter fallido | Login -> Settings -> Email newsletter -> agregar newsletter sin nombre ni descripción -> verificar error            |
+| 109 | Settings newsletters | Agregar newsletter fallido | Login -> Settings -> Email newsletter -> agregar newsletter de 192 caracteres -> verificar error                    |
+| 110 | Settings newsletters | Agregar newsletter fallido | Login -> Settings -> Email newsletter -> agregar newsletter 4000 caracteres descripción -> verificar error -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/32 |
+| 111 | Settings newsletters | Agregar newsletter fallido | Login -> Settings -> Email newsletter -> agregar newsletter con nombre y descripción -> verificar newsletter creado |
+| 112 | Settings newsletters | Agregar newsletter fallido | Login -> Settings -> Email newsletter -> agregar newsletter con nombre repetido -> verificar error                  |
+| 113 | Settings newsletters | Editar newsletter fallido  | Login -> Settings -> Email newsletter -> editar newsletter de 192 caracteres -> verificar error                     |
 
 
 
