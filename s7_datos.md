@@ -182,7 +182,7 @@ Con esta tecnica se construyeron los escenarios:
 
 
 
-### Para el ver el detalle de los 120 escenarios ejecutados de manera consolidada, puede hacerlo [Aca](s6_pros_contras)
+### Para el ver el detalle de los 120 escenarios ejecutados de manera consolidada, puede hacerlo [Aca](Listado-120-escenarios-de-prueba)
 
 
 
