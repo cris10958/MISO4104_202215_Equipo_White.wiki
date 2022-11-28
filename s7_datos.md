@@ -34,6 +34,12 @@ Con esta tecnica se construyeron los escenarios:
 |106 | Page | Edit Page with Tittle  greater than 255 character with Datapool Apriori | Crear Page -> Titulo y descrpcion del datapool inicial -> creacion exitosa. -> edit Page -> edit Titulo with more 255 character -> error |
 |107 | Page | Create Page with empty fields | Crear Page -> Titulo y descrpcion vacios -> creacion fallida. -> BUG (Si lo dejo guardar) |
 
+Adicional a ello se construyeron algunos escenarios con valores predefinidos directamente en los pasos de la prueba, estos son los listados a continuación:
+
+|ID|Sección|Nombre Prueba|Pasos de la Prueba|
+|---|-------|-------------|------------------|
+|62|tag create|Campo name solamente|campo name vacio-> clic new tag (Error de campo: You must specify a name for the tag)|
+|72|tag edit|Campo name solamente|Crear tag->Editar tag->campo name vacio-> clic new tag (Error de campo: You must specify a name for the tag)|
 
 ### Pool de datos (pseudo) aleatorio dinámico
 Para la generacion de datos pseudo aleatorios, se utilizó principalmente la herramienta Mockaroo y su respectiva libreria para usar en node.js
@@ -140,6 +146,33 @@ Con esta tecnica se construyeron los escenarios:
 |56 |	Profile update |	actualizar contrasena |		llenar campo Old password con la contraseña real y los demas campos vacios -> click al boton change password -> error: Sorry, passwords can't be blank|
 |57 |	Profile update |	actualizar contrasena |		llenar campo Old password con la contraseña real y los demas campos con numeros repetidos -> click al boton change password -> error:  Sorry, you cannot use an insecure password. |
 |58 |	Profile update |	actualizar contrasena |		llenar campo Old password con la contraseña real y los demas campos con contrasena alfanumerica -> click al boton change password -> success:   Password updated  |
+|63|tag create|Campo name solamente|campo name con más de 191 carateres-> clic new tag (Error de campo: Tag names cannot be longer than 191 characters.)|
+|64|tag create|Campo color|campo sin formato de color -> clic new tag (Error de campo: The colour should be in valid hex format)|
+|65|tag create|Campo Slug|campo slug con más de 191 carateres-> clic new tag (Error de campo: URL cannot be longer than 191 characters..)|
+|66|tag create|Campo Meta description|campo Meta description con más de 500 caracteres -> clic new tag (Error de campo: Meta Description cannot be longer than 500 characters.)|
+|67|tag create|Campo Meta title|campo Meta title con más de 300 caracteres -> clic new tag (Error de campo: Meta Title cannot be longer than 300 characters..)|
+|68|tag create|Campo Twitter title|campo Twitter title con más de 300 caracteres -> clic new tag (Error de formulario: Validation error, cannot edit tag. Validation failed for twitter_title.)|
+|69|tag create|Campo Twitter description|campo Twitter description con más de 500 caracteres -> clic new tag (Error de formulario: Validation error, cannot edit tag. Validation failed for twitter_description..)|
+|70|tag create|Campo Facebook title|campo Facebook title con más de 300 caracteres -> clic new tag (Error de formulario: Validation error, cannot edit tag. Validation failed for og_title.)|
+|71|tag create|Campo Facebook description|campo Facebook description con más de 500 caracteres -> clic new tag (Error de formulario: Validation error, cannot edit tag. Validation failed for og_description.)|
+|73|tag edit|Campo name solamente|Crear tag->Editar tag->campo name con más de 191 carateres-> clic new tag (Error de campo: Tag names cannot be longer than 191 characters.)|
+|74|tag edit|Campo color|Crear tag->Editar tag->campo sin formato de color -> clic new tag (Error de campo: The colour should be in valid hex format)|
+|75|tag edit|Campo Slug|Crear tag->Editar tag->campo slug con más de 191 carateres-> clic new tag (Error de campo: URL cannot be longer than 191 characters..)|
+|76|tag edit|Campo Meta description|Crear tag->Editar tag->campo Meta description con más de 500 caracteres -> clic new tag (Error de campo: Meta Description cannot be longer than 500 characters.)|
+|77|tag edit|Campo Meta title|Crear tag->Editar tag->campo Meta title con más de 300 caracteres -> clic new tag (Error de campo: Meta Title cannot be longer than 300 characters..)|
+|78|tag edit|Campo Twitter title|Crear tag->Editar tag->campo Twitter title con más de 300 caracteres -> clic new tag (Error de formulario: Validation error, cannot edit tag. Validation failed for twitter_title.)|
+|79|tag edit|Campo Twitter description|Crear tag->Editar tag->campo Twitter description con más de 500 caracteres -> clic new tag (Error de formulario: Validation error, cannot edit tag. Validation failed for twitter_description..)|
+|80|tag edit|Campo Facebook title|Crear tag->Editar tag->campo Facebook title con más de 300 caracteres -> clic new tag (Error de formulario: Validation error, cannot edit tag. Validation failed for og_title.)|
+|81|tag edit|Campo Facebook description|Crear tag->Editar tag->campo Facebook description con más de 500 caracteres -> clic new tag (Error de formulario: Validation error, cannot edit tag. Validation failed for og_description.)|
+|82|settings General|Campo Title|Editar Title con más de 150 caracteres -> clic save (Error de campo: Title is too long)|
+|83|settings General|Campo description|Editar description con más de 200 caracteres -> clic save (Error de campo: Description is too long)|
+|84|settings General|Campo Meta title|Settings->General->campo Meta title con más de 300 caracteres -> clic save (Error de fromulario: Validation error, cannot edit setting. ValidationError: Value in [settings.meta_title] exceeds maximum length of 300 characters..)|
+|85|settings General|Campo Meta description|Settings->General->campo Meta description con más de 500 caracteres -> clic save (Error de fromulario: Validation error, cannot edit setting. ValidationError: Value in [settings.meta_description] exceeds maximum length of 500 characters.)|
+|86|settings General|Campo Twitter title|Settings->General->campo Twitter title con más de 300 caracteres -> clic save (Error de fromulario: Validation error, cannot edit setting. ValidationError: Value in [settings.twitter_title] exceeds maximum length of 300 characters.)|
+|87|settings General|Campo Twitter description|Settings->General->campo Facebook title con más de 300 caracteres -> clic save (Error de fromulario: Validation error, cannot edit setting. ValidationError: Value in [settings.twitter_description] exceeds maximum length of 300 characters.)|
+|88|settings General|Campo Facebook title|Settings->General->campo Twitter description con más de 300 caracteres -> clic save (Error de fromulario: Validation error, cannot edit setting. ValidationError: Value in [settings.twitter_description] exceeds maximum length of 300 characters.)|
+|89|settings General|Campo Facebook description|Settings->General->campo Facebook descriptioncon más de 300 caracteres -> clic save (Error de fromulario: Validation error, cannot edit setting. ValidationError: Value in [settings.twitter_description] exceeds maximum length of 300 characters.)|
+|90|settings General|Campo Publication Language|Settings->General->campo Publication Language con más de 32626 caracteres -> clic save (Error de fromulario: Internal server error, cannot edit setting. ENAMETOOLONG: name too long, open)|
 | 108 | Settings newsletters | Agregar newsletter fallido | Login -> Settings -> Email newsletter -> agregar newsletter sin nombre ni descripción -> verificar error            |
 | 109 | Settings newsletters | Agregar newsletter fallido | Login -> Settings -> Email newsletter -> agregar newsletter de 192 caracteres -> verificar error                    |
 | 110 | Settings newsletters | Agregar newsletter fallido | Login -> Settings -> Email newsletter -> agregar newsletter 4000 caracteres descripción -> verificar error -> BUG https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/32 |
