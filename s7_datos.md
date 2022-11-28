@@ -88,17 +88,12 @@ Con esta tecnica se construyeron los escenarios:
 |34 |Login|	intento login fallido|		llenar campo con email que supere validación de email lo mas corto posible y contraseña valida -> error: There is no user with that email address. |
 |35 |Login|	Login exitoso		llenar| campo con email y contraseña validos -> login exitoso|
 |36	|Profile update|actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con string de mas de 255 caracteres -> guardar cambios (no da error) -> visitar sitio web -> la página del autor carga con normalidad pero muestra un mensaje 404|
-|37	|Profile update| actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con string con caracteres especiales -> guardar cambios (no da error, los caracteres especiales son eliminados)
- -> visitar sitio web -> la página del autor carga con normalidad pero muestra un mensaje 404|
-|38	|Profile update| actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con solo un punto (.) -> guardar cambios (no da error) -> visitar sitio web -> la página carga pero muestra
-un mensjae 404 not found|
-|39	|Profile update	|actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con solo un backslash (/) -> guardar cambios (no da error el sistema elimina el caracter y coloca la palabra user)
--> visitar sitio web -> la página carga con normalidad pero muestra un mensaje 404|
-|40	|Profile update| actualizar slug luego visitar sitio	|Login -> settings -> your profile -> slug vacio -> guardar cambios (no da error el sistema reemplaza el slug vacio con la palabra user)
--> visitar sitio web -> la página carga con normalidad pero muestra un mensaje 404|
+|37	|Profile update| actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con string con caracteres especiales -> guardar cambios (no da error, los caracteres especiales son eliminados) -> visitar sitio web -> la página del autor carga con normalidad pero muestra un mensaje 404|
+|38	|Profile update| actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con solo un punto (.) -> guardar cambios (no da error) -> visitar sitio web -> la página carga pero muestra un mensjae 404 not found|
+|39	|Profile update	|actualizar slug luego visitar sitio|	Login -> settings -> your profile -> slug con solo un backslash (/) -> guardar cambios (no da error el sistema elimina el caracter y coloca la palabra user) -> visitar sitio web -> la página carga con normalidad pero muestra un mensaje 404|
+|40	|Profile update| actualizar slug luego visitar sitio	|Login -> settings -> your profile -> slug vacio -> guardar cambios (no da error el sistema reemplaza el slug vacio con la palabra user) -> visitar sitio web -> la página carga con normalidad pero muestra un mensaje 404|
 |41|Profile update|	actualizar nombre	|	Login -> settings -> your profile -> nombre vacio -> save -> error: Please enter a name.|
-|42	|Profile update|	actualizar nombre	|	Login -> settings -> your profile -> nombre aleatorio con longitud mayor a 192 caracteres -> bug: el texto desplaza al botón guardar y no es posible hacer
-el update.|
+|42	|Profile update|	actualizar nombre	|	Login -> settings -> your profile -> nombre aleatorio con longitud mayor a 192 caracteres -> bug: el texto desplaza al botón guardar y no es posible hacer el update.|
 |43 |	Profile update |	actualizar nombre |		Login -> settings -> your profile -> nombre aleatorio con longitud menor a 191 caracteres  -> save -> guardado exitoso|
 |44 |	Profile update |	actualizar email |		Login -> settings -> your profile -> email vacio -> save -> error: Please supply a valid email address|
 |45 |	Profile update |	actualizar email |		Login -> settings -> your profile -> email que pase validacion pero muy corto (6 caracteres ) -> save -> guardado exitoso|
