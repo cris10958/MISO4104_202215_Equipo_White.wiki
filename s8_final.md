@@ -47,6 +47,10 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 ### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas con Escenarios de validación de datos.
 |Pros | Contras|
 |-----|--------|
+|Permite abarcar muchos escenarios de prueba al tiempo que se pone a prueba la validación de tipos de datos en un sistema|obliga a construir escenarios especificos para poder validar cada input por separado|
+|Son excelentes para validar los casos frontera de un input, ya sea por exceso o por defecto de información|Se entra a validar la probabilidad de que en un flujo real exista este comportamiento|
+|Los datos que se generan con longitud muy grande ayudan a validar el comportamiento visual de un campo en la página web en la que se encuentre|Los ajustes a realizar en la parte visual pueden llegar a ser complejos|
+
 
 ###  ![image](https://user-images.githubusercontent.com/111475768/205499684-895585a7-efaf-4e60-87a2-4b36b6cd9ad3.png) Listado Global de pruebas realizadas con las diferentes tecnicas.
 
