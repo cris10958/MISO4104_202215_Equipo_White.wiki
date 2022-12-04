@@ -25,12 +25,16 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 |-----|--------|
 |Permite validar una cantidad de eventos y entradas con múltiple propósito dentro de la aplicación. | Requieren de mucho tiempo.|
 |Permite una cobertura mayor de codigo ya que hace un escaneo de los elementos DCOM | Por el mismo escaneo realizado, para sitios muy grandes implicaria un nivel de profundidad mayor y el consumo de recursos seria altisimo. |
-|Si estamos ante una aplicación nueva, permite conocer los detalles de la aplicación y complementar la documentación entregada. | |
+|Si estamos ante una aplicación nueva, permite conocer los detalles de la aplicación y complementar la documentación entregada. |  |
 
 ### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas de Extremo a Extremo
 |Pros | Contras|
 |-----|--------|
-
+|Las pruebas E2E logran verificar el escenario como un todo, y esto agiliza el tiempo de construccion de las pruebas.|El tiempo de ejecución de las pruebas puede ser alto, dependiendo de las pruebas de unidad que estemos vinculando en el proceso. |
+|La correcta utilización de patrones como PageObject facilita la sostenibilidad de las pruebas en el tiempo y su correcta reutilización.| Al ser un reflejo del proceso de navegacion de un cliente en el sitio, se debe ser muy cuidadoso en que el diseño de los pasos cumpla con esos pasos para evitar inconsistencias en la prueba.|
+|Dependiendo de la herramienta utilizada, permite recopilar las imagenes o videos que respaldan la ejecución de la prueba.| Para la construcción de las pruebas se debe conocer a nivel basico de HTML, CSS, JS y de lenguajes de programación.|
+|Es muy util para validar impactos en los cambios de versiones ya que se puede reutilizar muy facil el script generado.| Dependiendo de la forma en que se construyeron las pruebasm pueden ser frágiles porque dependen de componentes visuales de la interfaz.|
+|Despues de la curva de aprendizaje se puede incorporar a los usuarios finales para que apoyen la ejecución de las pruebas y verifiquen la funcionalidad desde la necesidad de usuario.| |
 
 ### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas de Regresión Visual
 |Pros | Contras|
