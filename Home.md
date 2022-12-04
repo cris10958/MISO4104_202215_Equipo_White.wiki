@@ -6,6 +6,12 @@ Welcome to the MISO4104_202215_Equipo_White wiki!
 * Alexander Contreras
 * Alexander Benitez
 
+
+## Semana 8
+
+### [Estrategia de Pruebas Final](s8_final)
+
+
 ## Semana 7
 
 ### [Generación de Datos](s7_datos)
