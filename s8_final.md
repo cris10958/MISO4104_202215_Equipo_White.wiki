@@ -52,7 +52,7 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 |Los datos que se generan con longitud muy grande ayudan a validar el comportamiento visual de un campo en la página web en la que se encuentre|Los ajustes a realizar en la parte visual pueden llegar a ser complejos|
 
 
-###  ![image](https://user-images.githubusercontent.com/111475768/205499684-895585a7-efaf-4e60-87a2-4b36b6cd9ad3.png) Listado Global de pruebas realizadas con las diferentes tecnicas.
+###  ![image](https://user-images.githubusercontent.com/111475768/205499684-895585a7-efaf-4e60-87a2-4b36b6cd9ad3.png) Listado Global de Issues detectados realizadas con las diferentes tecnicas.
 
 |Identificador   de la prueba | Funcionalidad | Tecnica | Issue   Encontrado|
 |-----------------------------|---------------|---------|-------------------|
