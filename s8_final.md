@@ -27,8 +27,18 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 |Permite una cobertura mayor de codigo ya que hace un escaneo de los elementos DCOM | Por el mismo escaneo realizado, para sitios muy grandes implicaria un nivel de profundidad mayor y el consumo de recursos seria altisimo. |
 |Si estamos ante una aplicación nueva, permite conocer los detalles de la aplicación y complementar la documentación entregada. | |
 
+### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas de Extremo a Extremo
+|Pros | Contras|
+|-----|--------|
 
 
+### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas de Regresión Visual
+|Pros | Contras|
+|-----|--------|
+
+### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas con Escenarios de validación de datos.
+|Pros | Contras|
+|-----|--------|
 
 ###  ![image](https://user-images.githubusercontent.com/111475768/205499684-895585a7-efaf-4e60-87a2-4b36b6cd9ad3.png) Listado Global de pruebas realizadas con las diferentes tecnicas.
 
