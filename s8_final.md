@@ -3,7 +3,7 @@
 A continuación, enunciaremos las actividades comprendidas para la ultima estrategia de pruebas contemplada para este proyecto
 
 ###  ![image](https://user-images.githubusercontent.com/111475768/205499466-35e25f54-784f-4af9-8cde-84ad05828022.png) Video Explicativo
-[Video Final](https://uniandes-my.sharepoint.com/:v:/r/personal/a_benitezm_uniandes_edu_co/Documents/PruebasAutomatizadas/Semana8/Presentacion%20Final.mp4?csf=1&web=1&e=mg4wsu)
+[Video Final](https://uniandes-my.sharepoint.com/:v:/g/personal/a_benitezm_uniandes_edu_co/EVzGju-lWc9EnbuidGWTW5MBNDjPE-MVlIrnvhZjX0zrzg?e=R8M2Rd)
 
 
 ###  ![image](https://user-images.githubusercontent.com/111475768/205499640-3957b02e-b9d7-4c8a-9fd6-e4ee5bf24bd8.png) Documento de la estrategia Final
