@@ -20,6 +20,16 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 |Los escenarios de prueba se crean bajo el criterio del tester por lo que puede tener mucha mas profundidad para realizar la prueba | Se genera un cuello de botella a la hora de recopilar los datos encontrados. El humano le toma mucho tiempo almacenar la información. |
 
 
+### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas de Reconocimiento
+|Pros | Contras|
+|-----|--------|
+|Permite validar una cantidad de eventos y entradas con múltiple propósito dentro de la aplicación. | Requieren de mucho tiempo.|
+|Permite una cobertura mayor de codigo ya que hace un escaneo de los elementos DCOM | Por el mismo escaneo realizado, para sitios muy grandes implicaria un nivel de profundidad mayor y el consumo de recursos seria altisimo. |
+|Si estamos ante una aplicación nueva, permite conocer los detalles de la aplicación y complementar la documentación entregada. | |
+
+
+
+
 ###  ![image](https://user-images.githubusercontent.com/111475768/205499684-895585a7-efaf-4e60-87a2-4b36b6cd9ad3.png) Listado Global de pruebas realizadas con las diferentes tecnicas.
 
 |Identificador   de la prueba | Funcionalidad | Tecnica | Issue   Encontrado|
