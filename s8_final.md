@@ -11,8 +11,17 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 ###  ![image](https://user-images.githubusercontent.com/111475768/205499576-524f997e-26c8-425e-9c53-fa344001e695.png) Pruebas Exploratorias
 [Listado de Pruebas Manuales Exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/a_benitezm_uniandes_edu_co/Documents/PruebasAutomatizadas/Semana8/inventario-pruebas-exploratorias.xlsx?d=w14a2bc972e6f41e1a5fc0e2705ad6bec&csf=1&web=1&e=FU1n4o)
 
-###  ![image](https://user-images.githubusercontent.com/111475768/205499684-895585a7-efaf-4e60-87a2-4b36b6cd9ad3.png) Listado Global de pruebas realizadas con las diferentes tecnicas.
+### Pros y Contras Pruebas Manuales Exploratorias
+|Pros | Contras|
+|-----|--------|
+|Permiten realizar un análisis y sugerencias en base a la experiencia del tester. | Implica un consumo alto en el tiempo de nuestros recursos humanos. |
+|Habilita una realización de pruebas a elementos que no permiten automatización. | El humano por naturaleza tiene un patrón sesgado a la hora de interactuar con el sistema. |
+|Apoya notablemente la creación de documentación como punto de partida. | Existen pruebas con una cantidad abundante subactividades lo cual hace que sea difícil de repetir.  |
+|Permite el crecimiento de los testers con pruebas de dificultad sencilla. | Se genera un cuello de botella a la hora de recopilar los datos encontrados. El humano le toma mucho tiempo almacenar la información. |
+|El criterio humano crea los escenarios de prueba | El espacio de entradas y estados es limitado y toma mucho tiempo en probarse todos los escenarios. |
 
+
+###  ![image](https://user-images.githubusercontent.com/111475768/205499684-895585a7-efaf-4e60-87a2-4b36b6cd9ad3.png) Listado Global de pruebas realizadas con las diferentes tecnicas.
 
 |Identificador   de la prueba | Funcionalidad | Tecnica | Issue   Encontrado|
 |-----------------------------|---------------|---------|-------------------|
