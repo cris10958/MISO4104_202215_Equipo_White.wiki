@@ -105,3 +105,5 @@ PE045 | Error   de Validación de Titulo en la creación y edición de un POST |
 PE046 | Error   de Validación de Titulo en la creación y edición de una Pagina | E2E  con Validación de Datos | [Issue #35](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/36)
 
 
+###  Retrospectiva
+[Retrospectiva DAKI ](s8_retrospectiva)
