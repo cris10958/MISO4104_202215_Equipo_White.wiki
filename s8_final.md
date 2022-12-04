@@ -16,19 +16,19 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 
 |Identificador   de la prueba | Funcionalidad | Tecnica | Issue   Encontrado|
 |-----------------------------|---------------|---------|-------------------|
-PE001 | Editar   miembro | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/37
-PE002 | Cambiar   ajuste de Usuario | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/38
-PE003 | Ajustar   descripcion del sitio | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/39
-PE004 | Configurar   nombre del sitio | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/40
-PE005 | Sign   in - Realiza el inicio de sesión de los usuarios subscritos | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/42
-PE006 | Publish   - Realiza la creación de nueva publicación. | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/43
-PE007 | Forgot   - Realiza el envio de token para cambio de contraseña. | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/44
-PE008 | Import   members - Permite realizar el registro de subscriptores de forma masiva por   medio de un cargue de un archivo CSV. | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/45
-PE009 | Preview   - Cargar la previsualización de un post no vacio antes de su publicación. | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/46
-PE010 | Admon   - Crear Pagina Nueva | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/47
-PE011 | Admon   - Ordenar Post por fecha de Creacion | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/48
-PE012 | Admon   - Configurar el sitio en modo privado | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/49
-PE013 | Admon   - Personalizar Boton Suscripcion | Exploración Manual | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/50
+PE001 | Editar   miembro | Exploración Manual | [Issue #1](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/37)
+PE002 | Cambiar   ajuste de Usuario | Exploración Manual | [Issue #2](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/38)
+PE003 | Ajustar   descripcion del sitio | Exploración Manual | [Issue #3](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/39)
+PE004 | Configurar   nombre del sitio | Exploración Manual | [Issue #4](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/40)
+PE005 | Sign   in - Realiza el inicio de sesión de los usuarios subscritos | Exploración Manual | [Issue #5](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/42)
+PE006 | Publish   - Realiza la creación de nueva publicación. | Exploración Manual | [Issue #6](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/43)
+PE007 | Forgot   - Realiza el envio de token para cambio de contraseña. | Exploración Manual | [Issue #7](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/44)
+PE008 | Import   members - Permite realizar el registro de subscriptores de forma masiva por   medio de un cargue de un archivo CSV. | Exploración Manual | [Issue #8](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/45)
+PE009 | Preview   - Cargar la previsualización de un post no vacio antes de su publicación. | Exploración Manual | [Issue #9](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/46)
+PE010 | Admon   - Crear Pagina Nueva | Exploración Manual | [Issue #10](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/47)
+PE011 | Admon   - Ordenar Post por fecha de Creacion | Exploración Manual | [Issue #11](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/48)
+PE012 | Admon   - Configurar el sitio en modo privado | Exploración Manual | [Issue #12](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/49)
+PE013 | Admon   - Personalizar Boton Suscripcion | Exploración Manual | [Issue #13](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/50)
 PE014 | Admon   - Crear Miembro | Exploración Manual |  
 PE015 | Admon   - Crear Tags | Exploración Manual |  
 PE016 | Editar   un post Previamente creado | Exploración Manual |  
@@ -42,25 +42,25 @@ PE023 | Configurar   nombre del sitio | Exploración Manual |  
 PE024 | Ajustar   descripcion del sitio | Exploración Manual |  
 PE025 | Crear   miembros | Exploración Manual |  
 PE026 | Editar   miembro | Exploración Manual |  
-PE027 | Navegación   por Ghost | Exploración   Sistematica | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/15
-PE028 | Navegación   por Ghost | Exploración   Sistematica | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/14
-PE029 | Navegación   por Ghost | Exploración   Sistematica | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/13
-PE030 | Navegación   por Ghost | Exploración   Sistematica | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/12
-PE031 | Navegación   por Ghost | Exploración   Sistematica | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/11
-PE032 | Menu   General cambia entre las 2 versiones de Ghost | VRT | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/17
-PE033 | Listado   de "Members" y estadisticas de usuarios nuevos por dia | VRT | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/18
-PE034 | General   Settings | VRT | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/19
-PE035 | Navegación   Home Sitio Principal | VRT | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/20
-PE036 | Fuentes   en "Crear Pagina" | VRT | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/21
-PE037 | Estilos   en "Crear Pagina" | VRT | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/22
-PE038 | Función   de Publicación de Post y Paginas | VRT | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/23
-PE039 | Navegación   por Sitio - Post Creados | VRT | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/24
-PE040 | Error   filtros members | E2E  con Validación de Datos | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/29
-PE041 | Error   crear member campo label | E2E  con Validación de Datos | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/30
-PE042 | Error   editar member campo label | E2E  con Validación de Datos | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/31
-PE043 | Error   newsletter campo nombre | E2E  con Validación de Datos | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/32
-PE044 | Campo   fullname en profile | E2E  con Validación de Datos | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/34
-PE045 | Error   de Validación de Titulo en la creación y edición de un POST | E2E  con Validación de Datos | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/35
-PE046 | Error   de Validación de Titulo en la creación y edición de una Pagina | E2E  con Validación de Datos | https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/36
+PE027 | Navegación   por Ghost | Exploración   Sistematica | [Issue #14](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/15)
+PE028 | Navegación   por Ghost | Exploración   Sistematica | [Issue #15](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/14)
+PE029 | Navegación   por Ghost | Exploración   Sistematica | [Issue #16](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/13)
+PE030 | Navegación   por Ghost | Exploración   Sistematica | [Issue #17](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/12)
+PE031 | Navegación   por Ghost | Exploración   Sistematica | [Issue #18](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/11)
+PE032 | Menu   General cambia entre las 2 versiones de Ghost | VRT | [Issue #19](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/17)
+PE033 | Listado   de "Members" y estadisticas de usuarios nuevos por dia | VRT | [Issue #20](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/18)
+PE034 | General   Settings | VRT | [Issue #21](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/19)
+PE035 | Navegación   Home Sitio Principal | VRT | [Issue #22](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/20)
+PE036 | Fuentes   en "Crear Pagina" | VRT | [Issue #23](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/21)
+PE037 | Estilos   en "Crear Pagina" | VRT | [Issue #24](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/22)
+PE038 | Función   de Publicación de Post y Paginas | VRT | [Issue #25](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/23)
+PE039 | Navegación   por Sitio - Post Creados | VRT | [Issue #26](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/24)
+PE040 | Error   filtros members | E2E  con Validación de Datos | [Issue #27](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/29)
+PE041 | Error   crear member campo label | E2E  con Validación de Datos | [Issue #28](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/30)
+PE042 | Error   editar member campo label | E2E  con Validación de Datos | [Issue #29](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/31)
+PE043 | Error   newsletter campo nombre | E2E  con Validación de Datos | [Issue #32](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/32)
+PE044 | Campo   fullname en profile | E2E  con Validación de Datos | [Issue #33](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/34)
+PE045 | Error   de Validación de Titulo en la creación y edición de un POST | E2E  con Validación de Datos | [Issue #34](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/35)
+PE046 | Error   de Validación de Titulo en la creación y edición de una Pagina | E2E  con Validación de Datos | [Issue #35](https://github.com/cris10958/MISO4104_202215_Equipo_White/issues/36)
 
 
