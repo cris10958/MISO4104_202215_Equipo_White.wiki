@@ -39,6 +39,10 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 ### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas de Regresión Visual
 |Pros | Contras|
 |-----|--------|
+|Herramientas como ResembleJS utilizadas para la comparación de imágenes cuentan con buena documentación y ejemplos que hacen mas fácil la tarea de realizar este tipo de pruebas.|Se deben crear o ajustar scripts para obtener los resultados de las comparaciones de imágenes y definir si la prueba es exitosa o fallida de acuerdo a un umbral que varia según la aplicación o muchas veces la funcionalidad o pantallas.|
+|Se puede reutilizar los escenarios existentes de pruebas E2E para ajustar la captura de imágenes que serán usadas como insumo para las pruebas de regresión visual.|Cualquier cambio así sea mínimo en la interfaz gráfica de la aplicación bajo pruebas puede resultar en pruebas fallidas sin necesariamente ser bugs, todo depende del umbral establecido para la comparación.|
+|Las herramientas utilizadas son de fácil instalación y la ejecución de las pruebas es rápida.|Si se utilizan datos aleatorios en las pruebas también puede afectar el comportamiento.|
+
 
 ### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas con Escenarios de validación de datos.
 |Pros | Contras|
