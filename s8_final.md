@@ -7,7 +7,7 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 
 
 ###  ![image](https://user-images.githubusercontent.com/111475768/205499640-3957b02e-b9d7-4c8a-9fd6-e4ee5bf24bd8.png) Documento de la estrategia Final
-[Documento Final](https://uniandes-my.sharepoint.com/:b:/r/personal/a_benitezm_uniandes_edu_co/Documents/PruebasAutomatizadas/Semana8/estrategia-pruebas.pdf?csf=1&web=1&e=w8gacb)
+[Documento Final](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/Eect5wNEqxZMszICanF7vmgBd33MMUgCxBtcX9gHw-4PUQ?e=x0Z8gd)
 
 ###  ![image](https://user-images.githubusercontent.com/111475768/205499576-524f997e-26c8-425e-9c53-fa344001e695.png) Pruebas Exploratorias
 [Listado de Pruebas Manuales Exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/a_benitezm_uniandes_edu_co/Documents/PruebasAutomatizadas/Semana8/inventario-pruebas-exploratorias.xlsx?d=w14a2bc972e6f41e1a5fc0e2705ad6bec&csf=1&web=1&e=FU1n4o)
