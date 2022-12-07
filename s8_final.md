@@ -10,7 +10,7 @@ A continuación, enunciaremos las actividades comprendidas para la ultima estrat
 [Documento Final](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/Eect5wNEqxZMszICanF7vmgBd33MMUgCxBtcX9gHw-4PUQ?e=x0Z8gd)
 
 ###  ![image](https://user-images.githubusercontent.com/111475768/205499576-524f997e-26c8-425e-9c53-fa344001e695.png) Pruebas Exploratorias
-[Listado de Pruebas Manuales Exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/a_benitezm_uniandes_edu_co/Documents/PruebasAutomatizadas/Semana8/inventario-pruebas-exploratorias.xlsx?d=w14a2bc972e6f41e1a5fc0e2705ad6bec&csf=1&web=1&e=FU1n4o)
+[Listado de Pruebas Manuales Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/a_benitezm_uniandes_edu_co/EZe8ohRvLuFBpfwOJwWta-wB0BiP-_RcddA1tXDh46f2XA?e=E3msqa)
 
 ### ![image](https://user-images.githubusercontent.com/111475768/205505019-c3679c35-7c90-4330-8113-690dc00ea366.png) Pros y Contras Pruebas Manuales Exploratorias
 |Pros | Contras|
